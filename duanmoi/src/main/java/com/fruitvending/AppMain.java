@@ -1,3 +1,4 @@
+/* @module-note: Khoi tao he thong may ban trai cay tu dong va cau hinh Javalin server */
 package com.fruitvending;
 
 import com.fasterxml.jackson.databind.ObjectMapper;
