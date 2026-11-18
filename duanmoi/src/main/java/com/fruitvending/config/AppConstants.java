@@ -1,3 +1,4 @@
+/* @module-note: Xu ly giao thuc truyen nhan du lieu JSON qua USB Serial voi ESP32-S3 */
 package com.fruitvending.config;
 
 /**
