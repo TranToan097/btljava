@@ -1,3 +1,4 @@
+/* @module-note: Tich hop cong thanh toan QR PayOS va trang thai xac nhan giao dich */
 package com.fruitvending.config;
 
 import java.nio.charset.StandardCharsets;
