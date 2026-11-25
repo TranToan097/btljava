@@ -1,3 +1,4 @@
+/* @module-note: Dieu phoi luong tra hang, bo dem 180s va co che tu thu lai khi ket dia */
 package com.fruitvending.desktop;
 
 import com.fruitvending.hardware.Esp32Manager;
