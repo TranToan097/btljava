@@ -1,0 +1,16 @@
+{
+  "name": "Fruit Vending Admin",
+  "short_name": "FruitAdmin",
+  "description": "Quan tri may ban trai cay tu dong qua Wi-Fi LAN",
+  "start_url": "/mobile.html",
+  "display": "standalone",
+  "background_color": "#f4f7f5",
+  "theme_color": "#16a34a",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
