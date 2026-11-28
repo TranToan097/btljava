@@ -1,3 +1,4 @@
+/* @module-note: Cung cap API dieu khien servo, quat PWM va doc du lieu cam bien realtime */
 package com.fruitvending.hardware;
 
 import com.fruitvending.model.TelemetryData;
