@@ -1,3 +1,4 @@
+/* @module-note: Toi uu ket noi cong COM va xu ly ngoai le timeout cam bien laser */
 package com.fruitvending.hardware;
 
 import com.fruitvending.model.CoolingConfig;
