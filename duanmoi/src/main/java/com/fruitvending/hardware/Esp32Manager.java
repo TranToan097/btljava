@@ -1,3 +1,4 @@
+/* @module-note: Dong bo trang thai don hang giua Kiosk, Mobile Admin va he thong backend */
 package com.fruitvending.hardware;
 
 import com.fruitvending.model.CoolingConfig;
